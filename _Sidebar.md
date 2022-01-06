@@ -4,3 +4,4 @@
 - [Code of conduct](https://github.com/sentinel-db/sentinel/blob/main/code-of-conduct.md)
 - [Contribution guidelines](https://github.com/sentinel-db/sentinel/blob/main/CONTRIBUTING.md)
 - [License](https://github.com/sentinel-db/sentinel/blob/main/LICENSE)
+- [Source Code](https://github.com/sentinel-db/sentinel)
