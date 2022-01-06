@@ -20,3 +20,9 @@ Sentinel provides a safe and secure environment even within any Discord server b
 1. All of the data is securely converted to **Cypher-text** and stored in a **secure environment**.
 2. All the password is stored **registered with your unique discord ID** ensuring no one can access your passwords under any circumstances.
 3. All commands can be run in a **private channels** allowing no one to see your messages with the bot.
+
+## Installation
+
+[**Click here**](https://discord.com/api/oauth2/authorize?client_id=922866629229039626&permissions=534723951696&scope=bot) to install Sentinel to your server.
+
+The bot will ask set off permissions. [See all permissions here](https://github.com/sentinel-db/sentinel/blob/main/docs/permissions.md). Once approved, the bot will enter the server and create a new category named 'sentinel'. Under that category, it will create a new channel named 'sentinel-main'. Users can start running their commands and setup their private channels here.
